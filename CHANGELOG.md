@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Done-criteria: turn the outcome into 3-6 criteria, each with its check and expected evidence level; clarify the goal first if no check can be named.
+- Independent review is expected at High and Restricted risk: a fresh subagent (not a fork) that does not see the author's reasoning, with a defined brief (goal, criteria, diff, commands; never the author's conclusion), told to try to disprove the result and to stay inside the scope. A fixed serious finding goes back to the reviewer.
+- Closing: every criterion needs an observed result; cite the SHA of the work itself, stop own background processes, remove temporary worktrees, and on a blocker finish the rest and name what is missing.
+
 ## 2.2.0 — 2026-11-25
 
 - `tools/token_profile.py`: token and prompt-cache profile of Claude Code sessions from local logs (cost by category at API list prices, cache hit share, context size, single-call tool turns, full cache rebuilds by cause, most expensive sessions; `--session` for evaluation runs, `--json`, `--prices`). Reads only usage counters and timestamps; standard library only.

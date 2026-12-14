@@ -14,7 +14,7 @@ Before editing, state concisely:
 - **Evidence:** where the outcome becomes visible or readable.
 - **Boundary:** environment, data, budget and actions that need permission.
 
-Record them in the task note if work may span sessions or agents. Inspect relevant code, configuration and current changes first. Prefer the current architecture; never present a mock or demo as the requested feature.
+Write 3–6 done-criteria, each with its check ([handoff](references/handoff.md)). Record them in the task note if work may span sessions or agents. Inspect relevant code, configuration and current changes first. Prefer the current architecture; never present a mock or demo as the requested feature.
 
 ## B. Match checks to risk
 
@@ -53,6 +53,6 @@ On failure, find a concrete cause, fix within scope and rerun the affected check
 
 ## D. Review and hand off
 
-Review the final diff and in-scope regressions. For high risk, use an existing authorized reviewer if the cost is justified; label self-review as such.
+Review the final diff and in-scope regressions. For High and Restricted risk, use an independent fresh reviewer ([review](references/review.md)); else label self-review. Close only on observed results per criterion.
 
 Report each outcome as `Evidence: <level> (<environment>): <where observed>; not confirmed: <what and why>`, then blockers or remaining risk. Never invent results, metrics, access or external effects; never expose secrets or customer data.

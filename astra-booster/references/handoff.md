@@ -6,6 +6,10 @@ Before editing, inspect task ownership, active worktree, locks and current chang
 
 Write the acceptance condition (action, evidence, boundary) into the task note before the first long step, so the next agent verifies the same outcome.
 
+Done-criteria: 3–6 items, each with the check that proves it and the expected evidence level. If no check can be named, clarify the goal first (one question with a default) instead of coding.
+
+Closing: every criterion needs an observed result, not reasoning. Follow the project's commit and publish rules and cite the SHA of the work itself, stop your own background processes, remove temporary worktrees and boxes, and on a blocker finish everything else and name in one sentence what is missing.
+
 A concise handoff contains:
 1. Goal and observable acceptance condition.
 2. Project/repo/branch, modified files and relevant decisions.
